@@ -852,5 +852,9 @@
       ],
       "conclusion": "L'étude RIMAN RESEARCH confirme que l'Ampoule Microfluidizer Radiansome 100 d'INCELLDERM offre des performances sensorielles supérieures et une protection de la barrière adaptées aux microclimats canadiens, comme en témoigne un taux d'approbation de 92,0 % pour l'adéquation de la texture aux hivers secs. Cependant, le succès commercial est actuellement limité par les contraintes de distribution et la perception du prix, entraînant un NPS négatif (-10,0). Pour libérer la croissance, RIMAN doit prioriser la localisation de la chaîne d'approvisionnement pour répondre à l'obstacle de disponibilité de 98,0 % et améliorer les récits marketing autour de la technologie de microfluidisation brevetée pour justifier le point de prix premium. En convertissant les utilisateurs satisfaits mais passifs en promoteurs grâce à un meilleur accès et à une communication de valeur plus claire, RIMAN peut consolider sa position sur le marché canadien des soins de la peau dermatologiques."
     }
+  },
+  "dois": {
+    "kaggle": "10.34740/kaggle/dsv/22383536",
+    "huggingface": "10.57967/hf/11688"
   }
 }
